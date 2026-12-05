@@ -1,0 +1,12 @@
+{
+  "spec": 1,
+  "name": "Matcha Squishy",
+  "previewText": "Matcha Squishy - Custom Discord Font",
+  "main": {
+    "ggsans-Normal": "https://raw.githubusercontent.com/nikilisdevstaff-blip/matcha-squishy-font/main/Matcha%20Squishy.otf",
+    "ggsans-Bold": "https://raw.githubusercontent.com/nikilisdevstaff-blip/matcha-squishy-font/main/Matcha%20Squishy.otf",
+    "ggsans-Medium": "https://raw.githubusercontent.com/nikilisdevstaff-blip/matcha-squishy-font/main/Matcha%20Squishy.otf",
+    "ggsans-Semibold": "https://raw.githubusercontent.com/nikilisdevstaff-blip/matcha-squishy-font/main/Matcha%20Squishy.otf",
+    "ggsans-ExtraBold": "https://raw.githubusercontent.com/nikilisdevstaff-blip/matcha-squishy-font/main/Matcha%20Squishy.otf"
+  }
+}
