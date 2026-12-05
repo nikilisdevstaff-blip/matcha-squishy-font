@@ -1,12 +1,29 @@
 {
   "spec": 1,
   "name": "Matcha Squishy",
-  "previewText": "Matcha Squishy - Custom Discord Font",
+  "previewText": "Matcha Squishy - Custom Font",
   "main": {
+    "ABCGintoNord-ExtraBold": "https://raw.githubusercontent.com/nikilisdevstaff-blip/matcha-squishy-font/main/Matcha%20Squishy.otf",
+
     "ggsans-Normal": "https://raw.githubusercontent.com/nikilisdevstaff-blip/matcha-squishy-font/main/Matcha%20Squishy.otf",
-    "ggsans-Bold": "https://raw.githubusercontent.com/nikilisdevstaff-blip/matcha-squishy-font/main/Matcha%20Squishy.otf",
+    "ggsans-NormalItalic": "https://raw.githubusercontent.com/nikilisdevstaff-blip/matcha-squishy-font/main/Matcha%20Squishy.otf",
     "ggsans-Medium": "https://raw.githubusercontent.com/nikilisdevstaff-blip/matcha-squishy-font/main/Matcha%20Squishy.otf",
+    "ggsans-MediumItalic": "https://raw.githubusercontent.com/nikilisdevstaff-blip/matcha-squishy-font/main/Matcha%20Squishy.otf",
     "ggsans-Semibold": "https://raw.githubusercontent.com/nikilisdevstaff-blip/matcha-squishy-font/main/Matcha%20Squishy.otf",
-    "ggsans-ExtraBold": "https://raw.githubusercontent.com/nikilisdevstaff-blip/matcha-squishy-font/main/Matcha%20Squishy.otf"
+    "ggsans-SemiboldItalic": "https://raw.githubusercontent.com/nikilisdevstaff-blip/matcha-squishy-font/main/Matcha%20Squishy.otf",
+    "ggsans-Bold": "https://raw.githubusercontent.com/nikilisdevstaff-blip/matcha-squishy-font/main/Matcha%20Squishy.otf",
+    "ggsans-BoldItalic": "https://raw.githubusercontent.com/nikilisdevstaff-blip/matcha-squishy-font/main/Matcha%20Squishy.otf",
+    "ggsans-ExtraBold": "https://raw.githubusercontent.com/nikilisdevstaff-blip/matcha-squishy-font/main/Matcha%20Squishy.otf",
+    "ggsans-ExtraBoldItalic": "https://raw.githubusercontent.com/nikilisdevstaff-blip/matcha-squishy-font/main/Matcha%20Squishy.otf",
+
+    "NotoSans-Normal": "https://raw.githubusercontent.com/nikilisdevstaff-blip/matcha-squishy-font/main/Matcha%20Squishy.otf",
+    "NotoSans-NormalItalic": "https://raw.githubusercontent.com/nikilisdevstaff-blip/matcha-squishy-font/main/Matcha%20Squishy.otf",
+    "NotoSans-Medium": "https://raw.githubusercontent.com/nikilisdevstaff-blip/matcha-squishy-font/main/Matcha%20Squishy.otf",
+    "NotoSans-Semibold": "https://raw.githubusercontent.com/nikilisdevstaff-blip/matcha-squishy-font/main/Matcha%20Squishy.otf",
+    "NotoSans-Bold": "https://raw.githubusercontent.com/nikilisdevstaff-blip/matcha-squishy-font/main/Matcha%20Squishy.otf",
+    "NotoSans-ExtraBold": "https://raw.githubusercontent.com/nikilisdevstaff-blip/matcha-squishy-font/main/Matcha%20Squishy.otf",
+
+    "ggmono-Normal": "https://raw.githubusercontent.com/nikilisdevstaff-blip/matcha-squishy-font/main/Matcha%20Squishy.otf",
+    "SourceCodePro-Semibold": "https://raw.githubusercontent.com/nikilisdevstaff-blip/matcha-squishy-font/main/Matcha%20Squishy.otf"
   }
 }
